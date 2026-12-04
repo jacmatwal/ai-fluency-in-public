@@ -1,0 +1,3 @@
+# Run outputs. Copy a transcript into examples/ to publish it.
+transcripts/*.json
+plans/*.json
