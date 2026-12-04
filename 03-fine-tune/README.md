@@ -4,7 +4,7 @@
 
 ## Goal
 
-Train an open-weights model on the agent's domain and find out, with numbers, whether it helps.
+Train an open-weights model on the agent's domain (fitness) and find out, with numbers, whether it helps.
 
 ## Model
 

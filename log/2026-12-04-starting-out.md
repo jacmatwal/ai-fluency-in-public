@@ -10,4 +10,4 @@ Nothing yet worth claiming. The point of the log is that this section fills up.
 
 **What's next**
 
-Pick the vertical for the agent. Everything downstream depends on it, so it should be a domain with real tasks and answers that can be checked.
+The agent's vertical is fitness. Next is narrowing that to a first set of concrete tasks the agent should handle, with answers that can be checked, because the evals depend on it.
