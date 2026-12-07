@@ -16,7 +16,7 @@ Each step produces what the next one needs. The agent gives the evals something 
 
 | Step | Status | Finish line |
 | --- | --- | --- |
-| [01 Agent](01-agent/) | Not started | An agent that completes real fitness tasks end to end |
+| [01 Agent](01-agent/) | In progress | An agent that completes real fitness tasks end to end |
 | [02 Evals](02-evals/) | Not started | A repeatable eval suite with a baseline score for the agent |
 | [03 Fine-tune](03-fine-tune/) | Not started | A fine-tuned open model scored against that baseline |
 
